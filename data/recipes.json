@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "app": "Steffi’s Rezeptewelt",
-  "updatedAt": "2026-11-25T00:00:00.000Z",
+  "updatedAt": "2026-11-28T00:00:00.000Z",
   "categories": [
     {
       "id": "schnell-einfach",
@@ -329,52 +329,54 @@
     },
     {
       "id": "chatgpt-schweinefilet-parmesan-rahm",
-      "title": "Schweinelende mit Speckbohnen, Pfefferrahmsoße und Ofenkartoffeln",
+      "title": "Schweinelende mit Speckbohnen, Pfefferrahmsoße und Spätzle",
       "categoryId": "fleischgerichte",
       "source": "ChatGPT",
       "sourceType": "ChatGPT",
-      "time": 50,
-      "servings": 2,
+      "time": 55,
+      "servings": 4,
       "tags": [
         "Fleischgerichte",
         "Schweinelende",
         "Schweinefilet",
         "Speckbohnen",
         "Pfefferrahmsoße",
-        "Ofenkartoffeln"
+        "Spätzle"
       ],
       "ingredients": [
-        "400 g Schweinefilet",
-        "400 g grüne Bohnen",
-        "8 dünne Scheiben Frühstücksspeck",
-        "500 g Kartoffeln",
-        "1 Schalotte",
-        "1 kleine Knoblauchzehe",
-        "1 TL Tomatenmark",
-        "150 ml kräftige Rinder- oder Gemüsebrühe",
-        "150 ml Kochsahne",
-        "1 TL Dijon- oder mittelscharfer Senf",
-        "1 TL Worcestersauce",
-        "½ TL grob zerstoßener schwarzer Pfeffer",
-        "1 TL kalte Butter",
+        "800 g Schweinefilet",
+        "800 g grüne Bohnen",
+        "16 dünne Scheiben Frühstücksspeck",
+        "800 g frische Spätzle oder 500 g getrocknete Spätzle",
+        "2 Schalotten",
+        "2 kleine Knoblauchzehen",
+        "2 TL Tomatenmark",
+        "400 ml kräftige Rinder- oder Gemüsebrühe",
+        "400 ml Kochsahne",
+        "2 TL Dijon- oder mittelscharfer Senf",
+        "2 TL Worcestersauce",
+        "1 TL grob zerstoßener schwarzer Pfeffer",
+        "2 TL kalte Butter",
         "etwas Zitronensaft",
         "Öl, Salz und Paprikapulver",
-        "optional: etwas Thymian"
+        "optional: etwas Thymian",
+        "optional zum Binden: 1 TL Speisestärke mit 1 EL kaltem Wasser angerührt"
       ],
       "steps": [
-        "Backofen auf 220 °C Ober-/Unterhitze vorheizen. Kartoffeln in Spalten schneiden, mit Öl, Salz und Paprikapulver vermengen. Auf einem Blech verteilen und etwa 30–35 Minuten goldbraun backen, zwischendurch wenden.",
-        "Bohnen putzen und in Salzwasser 6–8 Minuten vorgaren. Abgießen und kurz kalt abschrecken. Jeweils eine kleine Portion Bohnen mit einer Scheibe Speck umwickeln.",
-        "Schweinefilet in etwa 3–4 cm dicke Medaillons schneiden, salzen und pfeffern. In einer heißen Pfanne mit etwas Öl von beiden Seiten kräftig anbraten. Hitze reduzieren und die Medaillons noch einige Minuten fertig garen. Herausnehmen und abgedeckt ruhen lassen.",
-        "Die Bohnenpäckchen in derselben Pfanne rundherum anbraten, bis der Speck knusprig und die Bohnen gar sind. Herausnehmen und warm halten. Überschüssiges Fett aus der Pfanne abgießen, den Bratensatz aber darin lassen.",
-        "Schalotte fein würfeln und im Bratensatz glasig braten. Knoblauch und Tomatenmark hinzufügen und kurz mitrösten. Mit Brühe ablöschen und den Bratensatz vom Pfannenboden lösen. Sahne, Senf, Worcestersauce und Pfeffer einrühren. Die Soße einige Minuten cremig einkochen lassen.",
-        "Kalte Butter in die Soße rühren und mit ein paar Tropfen Zitronensaft abschmecken. Erst jetzt vorsichtig salzen, da der Speck schon Würze abgibt. Lendenmedaillons kurz in der Soße erwärmen und mit Speckbohnen und Ofenkartoffeln servieren."
+        "Bohnen vorbereiten: Bohnen putzen und in Salzwasser 6–8 Minuten bissfest vorgaren. Abgießen und kurz kalt abschrecken. Jeweils eine Portion Bohnen mit einer Scheibe Frühstücksspeck umwickeln.",
+        "Spätzle vorbereiten: Getrocknete Spätzle nach Packungsangabe kochen. Frische Spätzle erst kurz vor dem Servieren in etwas Butter erwärmen und leicht anbraten.",
+        "Fleisch anbraten: Schweinefilet in etwa 3–4 cm dicke Medaillons schneiden, salzen und pfeffern. In einer heißen Pfanne mit etwas Öl von beiden Seiten kräftig anbraten. Hitze reduzieren und die Medaillons fertig garen. Herausnehmen und abgedeckt ruhen lassen.",
+        "Speckbohnen braten: Bohnenpäckchen in derselben Pfanne rundherum braten, bis der Speck knusprig und die Bohnen gar sind. Herausnehmen und warm halten. Überschüssiges Fett abgießen, den aromatischen Bratensatz in der Pfanne lassen.",
+        "Reichlich Pfefferrahmsoße kochen: Schalotten fein würfeln und im Bratensatz glasig braten. Knoblauch und Tomatenmark dazugeben und kurz mitrösten. Mit der Brühe ablöschen und den Bratensatz vom Pfannenboden lösen. Sahne, Senf, Worcestersauce und grob zerstoßenen Pfeffer einrühren. Die Soße bei mittlerer Hitze nur 3–4 Minuten sanft köcheln lassen, damit reichlich Soße bleibt.",
+        "Soße abschmecken: Für eine dickere Soße die angerührte Speisestärke nach und nach einrühren und kurz aufkochen lassen. Kalte Butter einrühren und mit etwas Zitronensaft abschmecken. Erst zum Schluss vorsichtig salzen, da der Speck bereits Würze abgibt.",
+        "Servieren: Medaillons kurz in der Soße erwärmen. Mit den Speckbohnen und Spätzle servieren und reichlich Soße über Fleisch und Spätzle geben."
       ],
       "createdAt": "2026-11-24T00:00:00.000Z",
       "updatedAt": "2026-11-28T00:00:00.000Z",
       "isFavorite": false,
       "prepTime": 20,
-      "description": "Zarte Schweinelende mit knusprigen Speckbohnen, kräftiger Pfefferrahmsoße und goldbraunen Ofenkartoffeln.",
-      "note": "Die Soße erst am Ende salzen, da der Speck bereits Würze abgibt. Für eine besonders kräftige Soße den Bratensatz gut mit der Brühe lösen."
+      "description": "Zarte Schweinelende mit knusprigen Speckbohnen, reichlich cremiger Pfefferrahmsoße und Spätzle.",
+      "note": "Für besonders viel Soße die Pfefferrahmsoße nur kurz einkochen lassen. Die angegebene Menge ergibt etwa 650–700 ml fertige Soße. Die Speisestärke nur nach Bedarf verwenden."
     },
     {
       "id": "chatgpt-mediterrane-lachs-spaghetti",
