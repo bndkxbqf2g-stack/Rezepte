@@ -856,7 +856,7 @@
     },
     {
       "id": "chatgpt-glasierter-hackbraten-schmandsoße-gurkensalat",
-      "title": "Glasierter Hackbraten mit Kartoffelbrei, Schmandsoße und Gurkensalat",
+      "title": "Glasierter Hackbraten mit Kartoffelbrei und Gurkensalat",
       "categoryId": "fleischgerichte",
       "source": "Nanis Cooking Skills (übermitteltes Rezept)",
       "sourceType": "Externer Rezeptvorschlag",
@@ -865,12 +865,11 @@
       "bakeTime": "75 Minuten",
       "servings": 4,
       "difficulty": "Einfach",
-      "description": "Saftiger Hackbraten mit süß-herzhafter Ketchup-Apfelessig-Glasur, cremigem Kartoffelbrei, zusätzlicher Schmandsoße und frischem Gurkensalat.",
+      "description": "Saftiger Hackbraten mit süß-herzhafter Ketchup-Apfelessig-Glasur, cremigem Kartoffelbrei und frischem Gurkensalat.",
       "tags": [
         "Hackbraten",
         "Kartoffelbrei",
         "Gurkensalat",
-        "Schmandsoße",
         "Familienessen",
         "Hausmannskost"
       ],
@@ -898,14 +897,7 @@
         "1 EL Weißweinessig",
         "1 EL Olivenöl",
         "Dill",
-        "Salz und Pfeffer für den Gurkensalat",
-        "200 g Schmand für die zusätzliche Schmandsoße",
-        "200 ml Rinderbrühe für die Schmandsoße",
-        "100 ml Kochsahne oder Milch für die Schmandsoße",
-        "1 kleine Schalotte für die Schmandsoße",
-        "1 TL Senf für die Schmandsoße",
-        "1 TL Worcestersauce für die Schmandsoße",
-        "1 TL Speisestärke mit etwas kaltem Wasser angerührt, nach Bedarf"
+        "Salz und Pfeffer für den Gurkensalat"
       ],
       "steps": [
         "Glasur zubereiten: 150 g Ketchup, Apfelessig und braunen Zucker in einer kleinen Schüssel gründlich vermengen.",
@@ -914,10 +906,9 @@
         "Glasur vollenden: Hackbraten aus dem Ofen nehmen, mit der restlichen Glasur bestreichen und weitere etwa 30 Minuten backen. Der Hackbraten muss vollständig durchgegart sein.",
         "Kartoffelbrei zubereiten: Kartoffeln schälen, in Salzwasser weich kochen und abgießen. Mit Butter und warmer Milch stampfen. Mit Salz und Muskat abschmecken.",
         "Gurkensalat zubereiten: Gurke in dünne Scheiben schneiden. Mit 3 EL Schmand, Weißweinessig, Olivenöl und Dill vermengen. Mit Salz und Pfeffer abschmecken und kurz durchziehen lassen.",
-        "Zusätzliche Schmandsoße kochen: Schalotte fein würfeln und anschwitzen. Mit Rinderbrühe ablöschen. Kochsahne oder Milch, Senf und Worcestersauce einrühren und kurz einkochen lassen. Schmand bei niedriger Hitze unterrühren. Nach Bedarf mit angerührter Speisestärke binden. Nicht mehr stark kochen lassen.",
-        "Servieren: Hackbraten in Scheiben schneiden und mit Kartoffelbrei, Gurkensalat und der zusätzlichen Schmandsoße servieren."
+        "Servieren: Hackbraten in Scheiben schneiden und mit Kartoffelbrei und Gurkensalat servieren."
       ],
-      "note": "Die Ketchup-Apfelessig-Mischung ist die Glasur des Hackbratens. Die Schmandsoße wird zusätzlich separat serviert. Für die Garzeit die vollständige Durchgarung prüfen; ideal ist eine Kerntemperatur von etwa 70–72 °C.",
+      "note": "Die Ketchup-Apfelessig-Mischung ist die Glasur des Hackbratens. Der Schmand wird ausschließlich für das Dressing des Gurkensalats verwendet. Für die Garzeit die vollständige Durchgarung prüfen; ideal ist eine Kerntemperatur von etwa 70–72 °C.",
       "createdAt": "2026-11-30T00:00:00.000Z",
       "updatedAt": "2026-11-30T00:00:00.000Z",
       "isFavorite": false
