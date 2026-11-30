@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "app": "Steffi’s Rezeptewelt",
-  "updatedAt": "2026-11-28T00:00:00.000Z",
+  "updatedAt": "2026-11-30T00:00:00.000Z",
   "categories": [
     {
       "id": "schnell-einfach",
@@ -852,6 +852,74 @@
       "note": "Kinderoption: Frikadellen, Kartoffelbrei und Gemüse getrennt anrichten.",
       "createdAt": "2026-11-25T00:00:00.000Z",
       "updatedAt": "2026-11-25T00:00:00.000Z",
+      "isFavorite": false
+    },
+    {
+      "id": "chatgpt-glasierter-hackbraten-schmandsoße-gurkensalat",
+      "title": "Glasierter Hackbraten mit Kartoffelbrei, Schmandsoße und Gurkensalat",
+      "categoryId": "fleischgerichte",
+      "source": "Nanis Cooking Skills (übermitteltes Rezept)",
+      "sourceType": "Externer Rezeptvorschlag",
+      "time": 90,
+      "prepTime": 20,
+      "bakeTime": "75 Minuten",
+      "servings": 4,
+      "difficulty": "Einfach",
+      "description": "Saftiger Hackbraten mit süß-herzhafter Ketchup-Apfelessig-Glasur, cremigem Kartoffelbrei, zusätzlicher Schmandsoße und frischem Gurkensalat.",
+      "tags": [
+        "Hackbraten",
+        "Kartoffelbrei",
+        "Gurkensalat",
+        "Schmandsoße",
+        "Familienessen",
+        "Hausmannskost"
+      ],
+      "ingredients": [
+        "700 g Bio-Hackfleisch",
+        "2 Eier",
+        "50 g Pankomehl",
+        "1 rote Zwiebel",
+        "70 g Ketchup",
+        "1 EL Worcestersauce",
+        "Petersilie",
+        "Thymian",
+        "1 EL Rinderbrühe",
+        "Pfeffer",
+        "Knoblauchpulver",
+        "150 g Ketchup für die Glasur",
+        "2 EL Apfelessig",
+        "1 EL brauner Zucker",
+        "1,2 kg Kartoffeln für den Kartoffelbrei",
+        "100 g Butter für den Kartoffelbrei",
+        "200–250 ml warme Milch für den Kartoffelbrei",
+        "Salz und Muskat für den Kartoffelbrei",
+        "1 Gurke",
+        "3 EL Schmand für den Gurkensalat",
+        "1 EL Weißweinessig",
+        "1 EL Olivenöl",
+        "Dill",
+        "Salz und Pfeffer für den Gurkensalat",
+        "200 g Schmand für die zusätzliche Schmandsoße",
+        "200 ml Rinderbrühe für die Schmandsoße",
+        "100 ml Kochsahne oder Milch für die Schmandsoße",
+        "1 kleine Schalotte für die Schmandsoße",
+        "1 TL Senf für die Schmandsoße",
+        "1 TL Worcestersauce für die Schmandsoße",
+        "1 TL Speisestärke mit etwas kaltem Wasser angerührt, nach Bedarf"
+      ],
+      "steps": [
+        "Glasur zubereiten: 150 g Ketchup, Apfelessig und braunen Zucker in einer kleinen Schüssel gründlich vermengen.",
+        "Hackbratenmasse herstellen: Pankomehl in eine große Schüssel geben. Die rote Zwiebel hineinraspeln. Hackfleisch, Eier, 70 g Ketchup, Worcestersauce, Petersilie, Thymian, Rinderbrühe, Pfeffer und Knoblauchpulver dazugeben und gründlich vermengen. Zu einem Laib formen.",
+        "Hackbraten backen: Eine Kastenform einfetten und den Hackbraten hineinsetzen. Rundherum mit etwa der Hälfte der Glasur bestreichen und bei 180 °C Ober-/Unterhitze etwa 45 Minuten backen.",
+        "Glasur vollenden: Hackbraten aus dem Ofen nehmen, mit der restlichen Glasur bestreichen und weitere etwa 30 Minuten backen. Der Hackbraten muss vollständig durchgegart sein.",
+        "Kartoffelbrei zubereiten: Kartoffeln schälen, in Salzwasser weich kochen und abgießen. Mit Butter und warmer Milch stampfen. Mit Salz und Muskat abschmecken.",
+        "Gurkensalat zubereiten: Gurke in dünne Scheiben schneiden. Mit 3 EL Schmand, Weißweinessig, Olivenöl und Dill vermengen. Mit Salz und Pfeffer abschmecken und kurz durchziehen lassen.",
+        "Zusätzliche Schmandsoße kochen: Schalotte fein würfeln und anschwitzen. Mit Rinderbrühe ablöschen. Kochsahne oder Milch, Senf und Worcestersauce einrühren und kurz einkochen lassen. Schmand bei niedriger Hitze unterrühren. Nach Bedarf mit angerührter Speisestärke binden. Nicht mehr stark kochen lassen.",
+        "Servieren: Hackbraten in Scheiben schneiden und mit Kartoffelbrei, Gurkensalat und der zusätzlichen Schmandsoße servieren."
+      ],
+      "note": "Die Ketchup-Apfelessig-Mischung ist die Glasur des Hackbratens. Die Schmandsoße wird zusätzlich separat serviert. Für die Garzeit die vollständige Durchgarung prüfen; ideal ist eine Kerntemperatur von etwa 70–72 °C.",
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
       "isFavorite": false
     }
   ]
